@@ -1,0 +1,4 @@
+azure-monitor-query
+azure-identity
+fastapi
+uvicorn
